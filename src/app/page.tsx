@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
 import Image from 'next/image';
 import Navbar from '@/components/Navbar';
 
@@ -20,11 +20,16 @@ interface CTAButton {
 
 export default function PortfolioPage() {
   const t = useTranslations();
+  const locale = useLocale();
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [showModal, setShowModal] = useState(false);
   const ctaButtons: CTAButton[] = [
     { title: 'Github', url: 'https://github.com/j1-dev' },
     { title: 'LinkedIn', url: 'https://linkedin.com/in/juan-garcia-marin' },
+    {
+      title: 'CV',
+      url: locale === 'es' ? '/esp_v3.pdf' : '/eng_v3.pdf',
+    },
   ];
 
   // Fade-in modal when selectedProject changes
@@ -86,19 +91,24 @@ export default function PortfolioPage() {
 
             {/* CTA Buttons */}
             <div className="flex sm:flex-row gap-4 justify-center md:justify-start mb-2 xs:mb-0">
-              {ctaButtons.map((cta) => (
-                <a
-                  key={cta.title}
-                  href={cta.url}
-                  className="group px-8 py-4 rounded-2xl text-accent font-semibold ">
-                  <span className="flex items-center justify-center space-x-2 text-lg">
-                    <span>{cta.title}</span>
-                    <span className="transform group-hover:translate-x-1 transition-transform duration-300">
-                      →
+              {ctaButtons.map((cta) => {
+                const isCV = cta.title === t('downloadCV');
+                return (
+                  <a
+                    key={cta.title}
+                    href={cta.url}
+                    target={isCV ? undefined : '_blank'}
+                    rel={isCV ? undefined : 'noopener noreferrer'}
+                    className="group px-8 py-4 rounded-2xl text-accent font-semibold ">
+                    <span className="flex items-center justify-center space-x-2 text-lg">
+                      <span>{cta.title}</span>
+                      <span className="transform group-hover:translate-x-1 transition-transform duration-300">
+                        →
+                      </span>
                     </span>
-                  </span>
-                </a>
-              ))}
+                  </a>
+                );
+              })}
             </div>
           </div>
 
