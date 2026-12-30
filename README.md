@@ -22,7 +22,7 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 ## Writing a blog post
 
-1. Create a folder in `content/blog`. Its name becomes the URL: `content/blog/my-post` is `/blog/my-post`.
+1. Create a folder in `public/blog`. Its name becomes the URL: `public/blog/my-post` is `/blog/my-post`.
 2. Add `en.md`, `es.md` or both. If a language is missing, the other one is shown with a note.
 3. Start each file with:
 
@@ -35,7 +35,7 @@ draft: true
 ---
 ```
 
-Drafts only show up with `npm run dev`. Remove the `draft` line and push to publish. Images go in `public/posts/` and are used as `![Description](/posts/file.png)`.
+Drafts only show up with `npm run dev`. Remove the `draft` line and push to publish. Put images in the post's folder and use them as `![Description](/blog/my-post/file.png)`.
 
 ## Learn More
 

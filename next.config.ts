@@ -4,9 +4,18 @@ import createNextIntlPlugin from 'next-intl/plugin';
 const nextConfig: NextConfig = {
   // Posts are read from disk at request time, so ship them with the server
   outputFileTracingIncludes: {
-    '/blog': ['./content/blog/**/*'],
-    '/blog/*': ['./content/blog/**/*'],
+    '/blog': ['./public/blog/**/*.md'],
+    '/blog/*': ['./public/blog/**/*.md'],
   },
+  // Everything in public/ is downloadable. Send raw Markdown to its page, so
+  // drafts don't show up on the live site.
+  redirects: async () => [
+    {
+      source: '/blog/:slug/:file(.*\\.md)',
+      destination: '/blog/:slug',
+      permanent: false,
+    },
+  ],
 };
 
 const withNextIntl = createNextIntlPlugin();

@@ -2,7 +2,7 @@ import fs from 'node:fs/promises';
 import path from 'node:path';
 import matter from 'gray-matter';
 
-const BLOG_DIR = path.join(process.cwd(), 'content', 'blog');
+const BLOG_DIR = path.join(process.cwd(), 'public', 'blog');
 const LOCALES = ['en', 'es'];
 const SHOW_DRAFTS = process.env.NODE_ENV !== 'production';
 
