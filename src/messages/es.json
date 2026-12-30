@@ -6,6 +6,8 @@
   "downloadCV": "Descargar CV",
   "greeting": "Hola y bienvenido, soy ",
   "tagline": "Junior Full-Stack Dev · ",
+  "intro": "Ingeniero de software en Ebury, en Málaga. Desarrollo servicios backend y automatizaciones.",
+  "portraitAlt": "Retrato en semitono de Juan García Marín",
   "specializations": ["React", "Java", "Docker", "Integración"],
   "projectCollection": "Una colección de proyectos que muestran mis habilidades técnicas y mi pasión por crear soluciones efectivas.",
   "projectList": [
@@ -31,19 +33,43 @@
       "pic_url": "/intellipic-lite.png"
     }
   ],
-  "skills": [
-    "TypeScript",
-    "Angular",
-    "React",
-    "Next.js",
-    "TailwindCSS",
-    "Java",
-    "Spring Framework",
-    "PostgreSQL",
-    "MySQL",
-    "Docker",
-    "Microservicios"
+  "experience": "Experiencia",
+  "experienceList": [
+    {
+      "company": "Ebury",
+      "type": "Jornada completa",
+      "location": "Málaga, híbrido",
+      "roles": [
+        {
+          "title": "Engineer I",
+          "period": "Nov 2026 – Actualidad",
+          "current": true,
+          "desc": "Diseño y desarrollo servicios backend y automatizaciones para el equipo de Client Ops / Automation: solicitudes de información de clientes, términos y condiciones, y migración de revisiones periódicas a la nube. También integraciones orientadas a eventos, seguridad de APIs, observabilidad y recuperación ante errores.",
+          "skills": ["Python", "AWS"]
+        },
+        {
+          "title": "Associate Software Engineer",
+          "period": "Mar 2026 – Nov 2026",
+          "desc": "Desarrollé sistemas internos para flujos de cumplimiento (compliance) y herramientas de Ops Web, colaborando con Producto y Operaciones para transformar necesidades operativas en soluciones escalables y auditables.",
+          "skills": ["TypeScript", "AWS"]
+        }
+      ]
+    },
+    {
+      "company": "CGI",
+      "type": "Prácticas",
+      "location": "Lisboa, híbrido",
+      "roles": [
+        {
+          "title": "Full Stack Developer",
+          "period": "Mar 2024 – Jun 2024",
+          "desc": "Sistema interno que gestiona propuestas de empleo desde su creación hasta la aprobación de RRHH. Microservicios con Spring Boot y frontend en Angular, entregado como un MVP plenamente funcional a falta de la integración con la intranet de CGI.",
+          "skills": ["Spring Boot", "Angular", "RxJS", "PostgreSQL", "Docker"]
+        }
+      ]
+    }
   ],
+  "skills": ["TypeScript", "Angular", "React", "Next.js", "TailwindCSS", "Java", "Spring Framework", "PostgreSQL", "MySQL", "Docker", "Microservicios"],
   "github": "GitHub",
   "linkedin": "LinkedIn",
   "viewProject": "Ver Proyecto",
@@ -57,5 +83,5 @@
   "message": "Mensaje",
   "fullName": "Tu nombre completo",
   "tellMe": "¡Cuéntame sobre tu proyecto o simplemente saluda!",
-  "footerText": "© 2025 {author}."
+  "footerText": "© 2026 {author}."
 }

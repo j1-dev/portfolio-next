@@ -6,6 +6,8 @@
   "downloadCV": "Download CV",
   "greeting": "Hello & welcome, I'm ",
   "tagline": "Junior Full-Stack Dev · ",
+  "intro": "Software engineer at Ebury in Málaga. I build backend services and automations.",
+  "portraitAlt": "Halftone portrait of Juan García Marín",
   "specializations": ["React", "Java", "Docker", "Integration"],
   "projectCollection": "A collection of projects that showcase my technical skills and passion for creating impactful solutions.",
   "projectList": [
@@ -31,19 +33,43 @@
       "pic_url": "/intellipic-lite.png"
     }
   ],
-  "skills": [
-    "TypeScript",
-    "Angular",
-    "React",
-    "Next.js",
-    "TailwindCSS",
-    "Java",
-    "Spring Framework",
-    "PostgreSQL",
-    "MySQL",
-    "Docker",
-    "Microservices"
+  "experience": "Experience",
+  "experienceList": [
+    {
+      "company": "Ebury",
+      "type": "Full-time",
+      "location": "Málaga, hybrid",
+      "roles": [
+        {
+          "title": "Engineer I",
+          "period": "Nov 2026 – Present",
+          "current": true,
+          "desc": "I design and build backend services and automations for the Client Ops / Automation team: customer information requests, terms and conditions, and moving periodic reviews to the cloud. Also event-driven integrations, API security, observability and error recovery.",
+          "skills": ["Python", "AWS"]
+        },
+        {
+          "title": "Associate Software Engineer",
+          "period": "Mar 2026 – Nov 2026",
+          "desc": "Built internal systems for compliance workflows and Ops Web tooling, working with Product and Operations to turn operational needs into scalable, auditable solutions.",
+          "skills": ["TypeScript", "AWS"]
+        }
+      ]
+    },
+    {
+      "company": "CGI",
+      "type": "Internship",
+      "location": "Lisbon, hybrid",
+      "roles": [
+        {
+          "title": "Full Stack Developer",
+          "period": "Mar 2024 – Jun 2024",
+          "desc": "An internal system that takes job proposals from creation to HR approval. Spring Boot microservices behind an Angular front end, delivered as a fully functional MVP pending integration with CGI's intranet.",
+          "skills": ["Spring Boot", "Angular", "RxJS", "PostgreSQL", "Docker"]
+        }
+      ]
+    }
   ],
+  "skills": ["TypeScript", "Angular", "React", "Next.js", "TailwindCSS", "Java", "Spring Framework", "PostgreSQL", "MySQL", "Docker", "Microservices"],
   "github": "GitHub",
   "linkedin": "LinkedIn",
   "viewProject": "View Project",
@@ -57,5 +83,5 @@
   "message": "Message",
   "fullName": "Your full name",
   "tellMe": "Tell me about your project or just say hello!",
-  "footerText": "© 2025 {author}."
+  "footerText": "© 2026 {author}."
 }
