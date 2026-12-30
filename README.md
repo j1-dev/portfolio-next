@@ -20,6 +20,23 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Writing a blog post
+
+1. Create a folder in `content/blog`. Its name becomes the URL: `content/blog/my-post` is `/blog/my-post`.
+2. Add `en.md`, `es.md` or both. If a language is missing, the other one is shown with a note.
+3. Start each file with:
+
+```md
+---
+title: My post
+description: One sentence for the list and link previews.
+date: 2026-12-30
+draft: true
+---
+```
+
+Drafts only show up with `npm run dev`. Remove the `draft` line and push to publish. Images go in `public/posts/` and are used as `![Description](/posts/file.png)`.
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

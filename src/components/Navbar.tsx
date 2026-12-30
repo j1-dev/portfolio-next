@@ -6,9 +6,9 @@ import { ThemeSwitcher } from './ThemeSwitcher';
 const Navbar = ({ className = '' }: { className?: string }) => {
   const t = useTranslations();
   const links = [
-    { href: '#experiencia', label: t('experience') },
-    { href: '#proyectos', label: t('projects') },
-    { href: '#contacto', label: t('contact') },
+    { href: '/#experiencia', label: t('experience') },
+    { href: '/#proyectos', label: t('projects') },
+    { href: '/#contacto', label: t('contact') },
     { href: '/blog', label: t('blog') },
   ];
 

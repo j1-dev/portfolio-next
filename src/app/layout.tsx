@@ -13,6 +13,12 @@ const typori = localFont({
   variable: '--font-typori',
 });
 
+const dmMono = localFont({
+  src: '../../public/font/DMMono/DMMono-Regular.ttf',
+  variable: '--font-dm-mono',
+  preload: false,
+});
+
 export default async function RootLayout({
   children,
 }: {
@@ -23,7 +29,7 @@ export default async function RootLayout({
   return (
     <html
       lang={locale}
-      className={typori.variable}
+      className={`${typori.variable} ${dmMono.variable}`}
       suppressHydrationWarning>
       <body>
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
